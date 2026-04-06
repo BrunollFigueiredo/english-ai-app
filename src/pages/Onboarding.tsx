@@ -101,7 +101,7 @@ export default function Onboarding() {
       // Após a última pergunta ser respondida, auto-inicia a finalização
       if (nextQuestion >= TOTAL_QUESTIONS) {
         setFinalizing(true)
-        setFinalizeError(false)
+        setFinalizeError(null)
         await runFinalization(msgsWithResponse)
       }
     } catch (err) {

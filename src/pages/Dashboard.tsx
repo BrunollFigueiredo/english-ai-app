@@ -7,7 +7,6 @@ import {
   getWeeklyStats,
   levelProgress,
   xpToNextLevel,
-  XP_THRESHOLDS,
 } from '../skills/progressSkill'
 import type { CEFRLevel, UserProfile } from '../types'
 

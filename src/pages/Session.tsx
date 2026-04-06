@@ -2,7 +2,6 @@ import { useState, useEffect } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { useUserProfileStore } from '../store/userProfile'
 import ExerciseCard from '../components/Exercise'
-import { XPGainBadge } from '../components/LevelBadge'
 import type { Exercise, ExerciseFeedback } from '../types'
 import {
   startStudySession,
